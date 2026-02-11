@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Study Time!</title>
+    <style>
+        body {
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            font-family: Arial, sans-serif;
+            background-color: #f0f8ff;
+        }
+
+        h1 {
+            color: #1a73e8;
+        }
+
+        button {
+            padding: 12px 25px;
+            font-size: 18px;
+            margin: 10px;
+            cursor: pointer;
+            position: relative;
+        }
+
+        #no {
+            position: absolute;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Stop playing and study! 📚</h1>
+
+    <div>
+        <button onclick="yesClicked()">Okay, I’ll study ✅</button>
+        <button id="no" onmouseover="moveNo()">No, I don’t want to ❌</button>
+    </div>
+
+    <script>
+        function yesClicked() {
+            alert("Good job! Time to focus! 🎯");
+        }
+
+        function moveNo() {
+            const button = document.getElementById("no");
+            const x = Math.random() * (window.innerWidth - 100);
+            const y = Math.random() * (window.innerHeight - 100);
+
+            button.style.left = x + "px";
+            button.style.top = y + "px";
+        }
+    </script>
+
+</body>
+</html>
